@@ -42,7 +42,6 @@ const closeMobileMenu = () => {
       {{ name }}
       </a>
 
-      <!-- Desktop Navigation -->
       <nav class="hidden lg:block" aria-label="Main navigation">
         <ul class="flex items-center gap-8">
           <li v-for="link in navLinks" :key="link.name">
@@ -57,7 +56,6 @@ const closeMobileMenu = () => {
         </ul>
       </nav>
 
-      <!-- Mobile Menu Button -->
       <button
         type="button"
         aria-label="Toggle navigation"
@@ -71,7 +69,7 @@ const closeMobileMenu = () => {
       </button>
     </div>
 
-    <!-- Mobile Navigation -->
+  
     <nav
       v-if="isMobileMenuOpen"
       class="border-t border-gray-800 bg-gray-950 px-6 py-4 lg:hidden"

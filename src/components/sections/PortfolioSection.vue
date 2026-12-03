@@ -107,13 +107,6 @@ const projects = [
               View on GitHub
             </a>
 
-            <span
-              v-else
-              class="text-sm text-gray-400"
-            >
-              Project details coming soon
-            </span>
-
           </div>
         </div>
       </div>

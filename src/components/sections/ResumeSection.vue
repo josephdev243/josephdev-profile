@@ -51,13 +51,6 @@ const skillGroups = [
   }
 ]
 
-const focusAreas = [
-  'Backend Development',
-  'Artificial Intelligence',
-  'Cybersecurity',
-  'Cloud Computing',
-  'Software Engineering'
-]
 </script>
 
 <template>
