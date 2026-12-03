@@ -1,47 +1,30 @@
+
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+import HeroSection from '@/components/sections/HeroSection.vue'
+import Footer from '@/components/layout/Footer.vue'
+import Navbar from '@/components/layout/Navbar.vue'
+import AboutSection from '@/components/sections/AboutSection.vue'
+import ResumeSection from '@/components/sections/ResumeSection.vue'
+import PortfolioSection from '@/components/sections/PortfolioSection.vue'
+import ServicesSection from './components/sections/ServicesSection.vue'
+import ContactSection from '@/components/sections/ContactSection.vue'
 </script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+  <div class="min-h-screen">
+    <Navbar />
 
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
+    <main class="min-h-screen pt-20">
+      <HeroSection />
+      <AboutSection />
+      <ResumeSection />
+      <PortfolioSection />
+      <ServicesSection />
+      <ContactSection />
+      
 
-  <main>
-    <TheWelcome />
-  </main>
+    </main>
+
+    <Footer />
+  </div>
 </template>
-
-<style scoped>
-header {
-  line-height: 1.5;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-}
-</style>
